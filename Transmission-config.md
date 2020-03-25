@@ -31,3 +31,13 @@ In it config need to check and change this lines
 ...
 ```
  `"rpc-whitelist": "0.0.0.0"` mean you can connect from any IP, you can enter only your home network 
+
+Start daemon and check it working propertly
+```
+systemctl start transmission-daemon 
+systemctl status transmission-daemon 
+```
+
+Open in browser http://SERVER_IP:9091/transmission/web/
+
+For debugging you can run `transmission-daemon -f -g /var/lib/transmission/.config/transmission-daemon`
