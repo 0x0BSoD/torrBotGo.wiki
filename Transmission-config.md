@@ -1,4 +1,4 @@
-## Centos
+## CentOS >7
 
 Install the transmission-daemon. 
 
