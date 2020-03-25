@@ -32,6 +32,12 @@ In it config need to check and change this lines
 ```
  `"rpc-whitelist": "0.0.0.0"` mean you can connect from any IP, you can enter only your home network 
 
+Allow connecting to port 9091
+```
+firewall-cmd --zone=public --add-port=9091/tcp --permanent
+firewall-cmd --reload
+```
+
 Start daemon and check it working propertly
 ```
 systemctl start transmission-daemon 
